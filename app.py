@@ -33,7 +33,7 @@ if "history" not in st.session_state:
     st.session_state.history = []
 
 # ==========================================
-# CSS GIAO DIỆN KHUNG VÀNG NÂU & NÚT CHỌN MỆNH GIÁ
+# CSS GIAO DIỆN
 # ==========================================
 st.markdown(
     """
@@ -41,6 +41,18 @@ st.markdown(
     .stApp {
         background: radial-gradient(circle at top, #2b170b 0%, #120904 75%);
         color: #f8e7c2;
+    }
+    .legal-warning-box {
+        background: rgba(127, 29, 29, 0.35);
+        border: 1.5px solid #f87171;
+        border-left: 6px solid #ef4444;
+        border-radius: 10px;
+        padding: 12px 16px;
+        margin-bottom: 14px;
+        color: #fee2e2;
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 1.5;
     }
     .board-frame {
         background: linear-gradient(180deg, #4b2a11 0%, #241206 55%, #190c04 100%);
@@ -92,6 +104,18 @@ st.markdown(
         margin-bottom: 12px;
     }
 </style>
+""",
+    unsafe_allow_html=True,
+)
+
+# ==========================================
+# CẢNH BÁO ĐẦU TRANG
+# ==========================================
+st.markdown(
+    """
+<div class="legal-warning-box">
+    ⚠️ CẢNH BÁO: Đây là tài liệu học tập được dùng là sản phẩm thử nghiệm, không sử dụng mục đích thương mại và cờ bạc mạng là vi phạm pháp luật.
+</div>
 """,
     unsafe_allow_html=True,
 )
